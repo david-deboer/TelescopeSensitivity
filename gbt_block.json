@@ -1,0 +1,361 @@
+{
+    "GBT": {
+        "PF1": {
+            "N": 1,
+            "f": [
+                0.29,
+                0.92
+            ],
+            "Ae": [
+                5576.326960121883,
+                5576.326960121883
+            ],
+            "Tsys": [
+                19.1,
+                19.1
+            ],
+            "units": {
+                "f": "GHz",
+                "Ae": "m^2",
+                "Tsys": "K"
+            },
+            "reference": "Online sensitivity calculator https://dss.gb.nrao.edu/calculator-ui/war/Calculator_ui.html"
+        },
+        "PF2": {
+            "N": 1,
+            "f": [
+                0.92,
+                1.23
+            ],
+            "Ae": [
+                5576.326960121883,
+                5576.326960121883
+            ],
+            "Tsys": [
+                19.1,
+                19.1
+            ],
+            "units": {
+                "f": "GHz",
+                "Ae": "m^2",
+                "Tsys": "K"
+            },
+            "reference": "Online sensitivity calculator https://dss.gb.nrao.edu/calculator-ui/war/Calculator_ui.html"
+        },
+        "L": {
+            "N": 1,
+            "f": [
+                1.15,
+                1.73
+            ],
+            "Ae": [
+                5576.326960121883,
+                5576.326960121883
+            ],
+            "Tsys": [
+                19.1,
+                19.1
+            ],
+            "units": {
+                "f": "GHz",
+                "Ae": "m^2",
+                "Tsys": "K"
+            },
+            "reference": "Online sensitivity calculator https://dss.gb.nrao.edu/calculator-ui/war/Calculator_ui.html"
+        },
+        "S": {
+            "N": 1,
+            "f": [
+                1.73,
+                2.6
+            ],
+            "Ae": [
+                5576.326960121883,
+                5576.326960121883
+            ],
+            "Tsys": [
+                17.1,
+                17.1
+            ],
+            "units": {
+                "f": "GHz",
+                "Ae": "m^2",
+                "Tsys": "K"
+            },
+            "reference": "Online sensitivity calculator https://dss.gb.nrao.edu/calculator-ui/war/Calculator_ui.html"
+        },
+        "C": {
+            "N": 1,
+            "f": [
+                3.95,
+                8.0
+            ],
+            "Ae": [
+                5576.326960121883,
+                5576.326960121883
+            ],
+            "Tsys": [
+                19.2,
+                19.2
+            ],
+            "units": {
+                "f": "GHz",
+                "Ae": "m^2",
+                "Tsys": "K"
+            },
+            "reference": "Online sensitivity calculator https://dss.gb.nrao.edu/calculator-ui/war/Calculator_ui.html"
+        },
+        "X": {
+            "N": 1,
+            "f": [
+                8.0,
+                12.0
+            ],
+            "Ae": [
+                5497.787143782138,
+                5497.787143782138
+            ],
+            "Tsys": [
+                25.7,
+                25.7
+            ],
+            "units": {
+                "f": "GHz",
+                "Ae": "m^2",
+                "Tsys": "K"
+            },
+            "reference": "Online sensitivity calculator https://dss.gb.nrao.edu/calculator-ui/war/Calculator_ui.html"
+        },
+        "Ku": {
+            "N": 1,
+            "f": [
+                12.0,
+                15.4
+            ],
+            "Ae": [
+                5497.787143782138,
+                5497.787143782138
+            ],
+            "Tsys": [
+                28.1,
+                28.1
+            ],
+            "units": {
+                "f": "GHz",
+                "Ae": "m^2",
+                "Tsys": "K"
+            },
+            "reference": "Online sensitivity calculator https://dss.gb.nrao.edu/calculator-ui/war/Calculator_ui.html"
+        },
+        "KFPA": {
+            "N": 1,
+            "f": [
+                17.0,
+                27.5
+            ],
+            "Ae": [
+                5340.707511102649,
+                5340.707511102649
+            ],
+            "Tsys": [
+                45.4,
+                45.4
+            ],
+            "units": {
+                "f": "GHz",
+                "Ae": "m^2",
+                "Tsys": "K"
+            },
+            "reference": "Online sensitivity calculator https://dss.gb.nrao.edu/calculator-ui/war/Calculator_ui.html"
+        },
+        "KaF1": {
+            "N": 1,
+            "f": [
+                26.0,
+                31.0
+            ],
+            "Ae": [
+                5183.627878423159,
+                5183.627878423159
+            ],
+            "Tsys": [
+                75.5,
+                75.5
+            ],
+            "units": {
+                "f": "GHz",
+                "Ae": "m^2",
+                "Tsys": "K"
+            },
+            "reference": "Online sensitivity calculator https://dss.gb.nrao.edu/calculator-ui/war/Calculator_ui.html"
+        },
+        "KaF2": {
+            "N": 1,
+            "f": [
+                31.0,
+                37.0
+            ],
+            "Ae": [
+                5183.627878423159,
+                5183.627878423159
+            ],
+            "Tsys": [
+                75.5,
+                75.5
+            ],
+            "units": {
+                "f": "GHz",
+                "Ae": "m^2",
+                "Tsys": "K"
+            },
+            "reference": "Online sensitivity calculator https://dss.gb.nrao.edu/calculator-ui/war/Calculator_ui.html"
+        },
+        "KaF3": {
+            "N": 1,
+            "f": [
+                37.0,
+                39.5
+            ],
+            "Ae": [
+                4869.468613064179,
+                4869.468613064179
+            ],
+            "Tsys": [
+                211.7,
+                211.7
+            ],
+            "units": {
+                "f": "GHz",
+                "Ae": "m^2",
+                "Tsys": "K"
+            },
+            "reference": "Online sensitivity calculator https://dss.gb.nrao.edu/calculator-ui/war/Calculator_ui.html"
+        },
+        "Q": {
+            "N": 1,
+            "f": [
+                39.5,
+                49.8
+            ],
+            "Ae": [
+                4633.849164044945,
+                4633.849164044945
+            ],
+            "Tsys": [
+                108.2,
+                108.2
+            ],
+            "units": {
+                "f": "GHz",
+                "Ae": "m^2",
+                "Tsys": "K"
+            },
+            "reference": "Online sensitivity calculator https://dss.gb.nrao.edu/calculator-ui/war/Calculator_ui.html"
+        },
+        "W1": {
+            "N": 1,
+            "f": [
+                68.0,
+                74.0
+            ],
+            "Ae": [
+                3455.7519189487725,
+                3455.7519189487725
+            ],
+            "Tsys": [
+                207.5,
+                207.5
+            ],
+            "units": {
+                "f": "GHz",
+                "Ae": "m^2",
+                "Tsys": "K"
+            },
+            "reference": "Online sensitivity calculator https://dss.gb.nrao.edu/calculator-ui/war/Calculator_ui.html"
+        },
+        "W2": {
+            "N": 1,
+            "f": [
+                74.0,
+                80.0
+            ],
+            "Ae": [
+                3141.5926535897934,
+                3141.5926535897934
+            ],
+            "Tsys": [
+                146.9,
+                146.9
+            ],
+            "units": {
+                "f": "GHz",
+                "Ae": "m^2",
+                "Tsys": "K"
+            },
+            "reference": "Online sensitivity calculator https://dss.gb.nrao.edu/calculator-ui/war/Calculator_ui.html"
+        },
+        "W3": {
+            "N": 1,
+            "f": [
+                80.0,
+                86.0
+            ],
+            "Ae": [
+                2905.9732045705587,
+                2905.9732045705587
+            ],
+            "Tsys": [
+                126.0,
+                126.0
+            ],
+            "units": {
+                "f": "GHz",
+                "Ae": "m^2",
+                "Tsys": "K"
+            },
+            "reference": "Online sensitivity calculator https://dss.gb.nrao.edu/calculator-ui/war/Calculator_ui.html"
+        },
+        "W4": {
+            "N": 1,
+            "f": [
+                86.0,
+                92.0
+            ],
+            "Ae": [
+                2591.8139392115795,
+                2591.8139392115795
+            ],
+            "Tsys": [
+                126.4,
+                126.4
+            ],
+            "units": {
+                "f": "GHz",
+                "Ae": "m^2",
+                "Tsys": "K"
+            },
+            "reference": "Online sensitivity calculator https://dss.gb.nrao.edu/calculator-ui/war/Calculator_ui.html"
+        },
+        "ARGUS": {
+            "N": 1,
+            "f": [
+                75.0,
+                115.5
+            ],
+            "Ae": [
+                2277.6546738526,
+                2277.6546738526
+            ],
+            "Tsys": [
+                104.2,
+                104.2
+            ],
+            "units": {
+                "f": "GHz",
+                "Ae": "m^2",
+                "Tsys": "K"
+            },
+            "reference": "Online sensitivity calculator https://dss.gb.nrao.edu/calculator-ui/war/Calculator_ui.html"
+        }
+    }
+}
